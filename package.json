@@ -1,0 +1,17 @@
+{
+  "name": "av-industrial-360",
+  "version": "0.1.0",
+  "description": "AV Industrial 360 - Regional Business Ecosystem",
+  "main": "src/index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "Ashok Kumar",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "private": true
+}
